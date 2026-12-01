@@ -1,11 +1,11 @@
-**Idiomas:** [Português](README.pt.md)
+[![arckhe-personal-benchmark — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-personal-benchmark/)
 
 # /benchmark, Your History Is Your Benchmark
 
 ## 📖 Guia de uso
 
 Guia completo com visão geral e passo a passo:
-**https://inematds.github.io/personal-benchmark/guia/**
+**https://linnoff88-dev.github.io/arckhe-personal-benchmark/guia/**
 
 Stop asking "have you tried the new model?" Your own Claude Code history is the only
 benchmark that matters: the tasks you actually do, judged by the standards you actually

@@ -6,7 +6,7 @@
 
 ## 📖 Guia de uso
 
-Guia completo com visão geral e passo a passo: **https://inematds.github.io/personal-benchmark/guia/**
+Guia completo com visão geral e passo a passo: **https://linnoff88-dev.github.io/arckhe-personal-benchmark/guia/**
 
 Stop asking "have you tried the new model?" Your own Claude Code history is the only benchmark that matters: the tasks you actually do, judged by the standards you actually hold. This skill mines your past conversations into a personal test suite, replays it against any Claude model (or effort level) headlessly, and hands you a verdict.
 
