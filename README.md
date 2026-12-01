@@ -1,9 +1,11 @@
-?# /benchmark, Your History Is Your Benchmark
+**Idiomas:** [Português](README.pt.md)
 
-## �Y"- Guia de uso
+# /benchmark, Your History Is Your Benchmark
 
-Guia completo com visêo geral e passo a passo:
-**https://linnoff88-dev.github.io/arckhe-/guia/**
+## 📖 Guia de uso
+
+Guia completo com visão geral e passo a passo:
+**https://inematds.github.io/personal-benchmark/guia/**
 
 Stop asking "have you tried the new model?" Your own Claude Code history is the only
 benchmark that matters: the tasks you actually do, judged by the standards you actually
@@ -148,7 +150,3 @@ scripts/               the pipeline (see table above)
 ```
 
 Built by Mark Kashef ([Early AI-dopters](https://www.skool.com/earlyaidopters/about)).
-
----
-
-Projeto  - ARCKHÉe
