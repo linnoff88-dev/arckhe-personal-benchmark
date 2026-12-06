@@ -1,4 +1,4 @@
-[![arckhe-personal-benchmark — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-personal-benchmark/)
+[![arckhe-personal-benchmark — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-personal-benchmark/guia/)
 
 # /benchmark, Your History Is Your Benchmark
 
